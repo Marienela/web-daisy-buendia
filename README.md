@@ -1,56 +1,58 @@
-# Sitio web para una especialista en publicidad digital
+# Website for a digital advertising specialist
 
-Diseño, desarrollo y publicación del sitio de **Daisy Buendía**, que gestiona campañas en Meta, Google y TikTok para emprendedores y pequeños negocios.
+**English** · [Español](README.es.md)
 
-**Sitio publicado:** [daisybuendia.com](https://daisybuendia.com)
+Design, development and launch of the website of **Daisy Buendía**, who manages Meta, Google and TikTok campaigns for entrepreneurs and small businesses.
 
-![Portada del sitio](capturas/portada.jpg)
+**Live site (in Spanish):** [daisybuendia.com](https://daisybuendia.com)
 
-## El reto
+![Home page of the website](capturas/portada.jpg)
 
-La clienta quería una página con contenido de verdad, que explicara a fondo lo que ofrece y no fuera solo una tarjeta de presentación.
+## The challenge
 
-## El proceso
+The client wanted a website with real content. It had to explain her services in depth, not just work as a business card.
 
-1. **Paleta de colores.** Antes de diseñar la página, armamos la paleta con los colores que definió la clienta.
-2. **Referencias.** Estudié diseños de la biblioteca de Divi (Elegant Themes) para decidir la estructura y crear una versión propia.
-3. **Construcción.** Desarrollé el sitio con Claude Code, aplicando la paleta en todas las secciones.
-4. **Revisión.** Verifiqué con la clienta el contenido de cada sección.
-5. **Publicación.** Subí el sitio a Hostinger y conecté el formulario de contacto.
+## The process
 
-### De la paleta al sitio
+1. **Color palette.** Before designing the site, we created the palette with the colors the client chose.
+2. **References.** I studied layouts from the Divi library (Elegant Themes) to decide the structure and create an original version.
+3. **Development.** I built the site with Claude Code and used the palette in every section.
+4. **Review.** I checked the content of each section with the client.
+5. **Launch.** I published the site on Hostinger and connected the contact form.
 
-![Paleta de la marca](capturas/paleta.png)
+### From palette to website
 
-| Color | Código en el sitio | Uso |
+![Brand color palette](capturas/paleta.png)
+
+| Color | Code used on the site | Use |
 |---|---|---|
-| Carbón | `#15161A` | Textos y fondos de contraste |
-| Blanco | `#FFFFFF` | Fondos y tarjetas |
-| Amarillo | `#F5A623` | Botones y detalles destacados |
+| Charcoal | `#15161A` | Text and contrast backgrounds |
+| White | `#FFFFFF` | Backgrounds and cards |
+| Yellow | `#F5A623` | Buttons and highlights |
 
-![Sección de servicios](capturas/servicios.jpg)
+![Services section](capturas/servicios.jpg)
 
-![Sección de planes](capturas/planes.jpg)
+![Plans section](capturas/planes.jpg)
 
-## Qué incluye
+## What it includes
 
-- Servicios, resultados, proceso de trabajo, planes, preguntas frecuentes y contacto
-- Pestañas para comparar Meta, Google y TikTok, que también se manejan con el teclado
-- Formulario que valida los datos y los envía por correo con FormSubmit
-- Botones de WhatsApp con un mensaje ya escrito
-- Adaptación a distintos tamaños de pantalla
-- Página de política de privacidad
+- Services, results, work process, plans, FAQ and contact sections
+- Tabs to compare Meta, Google and TikTok, which also work with the keyboard
+- A form that checks the data and sends it by email with FormSubmit
+- WhatsApp buttons with a message already written
+- A layout that adapts to different screen sizes
+- A privacy policy page
 
-## Herramientas
+## Tools
 
-HTML, CSS y JavaScript · Claude Code · Biblioteca de Divi como referencia · FormSubmit · Hostinger
+HTML, CSS and JavaScript · Claude Code · Divi library as a reference · FormSubmit · Hostinger
 
-## Resultado
+## Result
 
-Un sitio publicado y en uso. Fue mi primera página web, hecha de principio a fin.
+A live website that is in use today. It was my first website, and I built it from start to finish.
 
-## Sobre este repositorio
+## About this repository
 
-La carpeta `sitio/` contiene el código. No incluye las fotos ni los videos de la clienta, y sus datos de contacto se reemplazaron por datos de ejemplo. Para ver el sitio completo, visita [daisybuendia.com](https://daisybuendia.com).
+The `sitio/` folder contains the code. It does not include the client's photos or videos, and her contact details were replaced with sample data. To see the full site, visit [daisybuendia.com](https://daisybuendia.com).
 
-Proyecto mostrado con autorización de la clienta.
+Project shown with the client's permission.
